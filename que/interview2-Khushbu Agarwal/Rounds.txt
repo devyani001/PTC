@@ -1,0 +1,79 @@
+PTC RECRUITMENT ROUNDS
+-------------------------
+
+Criteria
+- min 60% (10th & 12th)
+- ZERO BACKLOG
+
+1. Aptitude
+   - Logical Reasoning
+   - Quantitative Apti
+   - Coding Que
+   - Testing Que
+
+TWO rounds
+1) Testing
+   - 1st round madhe 2 interviewer hote
+   - Resume based interview
+     java project, flutter internship question + projects
+
+
+
+
+INTERVIEW ROUND-1
+-------------------
+1) will you be able to keep up with a QA role ?
+   tumhala testing cha role chalel ka
+   - yes (+ve ans) , improve my knowledge, company vel , training deil shikayla
+
+2) internship ka keli, ksa dokyat aal, ani flutter chi ch kaa br ?
+   - java pahile yet hot mg tyat ka nhi keli nantr flutter madhe keli asti
+   - app dev interest
+   - flutter cross platform - iOS&android
+
+   - project explain 
+     a) quiz app  - flutter
+       - testing chya point of view ne test cases kashya handle kelya
+       - text center lach ka thevla, font,color hach ka thevla
+       - next page vr jayla ky kel
+       - Database --> questions kuthe store kele
+       - last madhe congratulations image dili => ti velevr display vhayla ky kel, ani jr issue ala tr ksa tackle kral
+       - ani image ji ghetli ti asset vrun ghetli ki network vrun ghetli ani doghat difference ky ahe
+
+     b) todo list - flutter
+       - quiz app nantr todo ch ka ghetla
+       - SQLite use kela
+       - jr card edit kela tr toch card edit hoto ki mg new card bnto
+       - phone madhe dakhwle app, mg te laptop madhun phone madhe kse ky ale
+
+       - next project ky asnar
+
+
+   - pahile netflix, instagram, youtube he explain kele nantr he pjt explain kele
+
+3) college and internship manage
+
+
+
+INTERVIEW ROUND-2 (Technical + Managerial)
+---------------------------------------------
+1) tesing ok or not ?
+2) mostly que repeated, whether she is giving same ans as previous or not
+3) API Binding
+4) fav sub - math puzzle asked
+   ABC + ABC + ABC = CCC
+   find values of A,B,C ? 
+   Approach was right , its ok ? 
+5) Google ui - testing chya point of view ne ky improvements lagtil
+   - 0 no mension nvhta, backspace btn nvhta, countrycode and flag was absent there, search box button error
+6) tyanni vicharla skip ch option pahije ka nhi
+
+------------------------------------------------
+manager ani hr same so tyanche que pn tyanni ch vicharle
+
+1) seniors kdun ky expect krta if u got selected
+2) as te internship provide krtat so college la tyanchya kdun ky expect ahe
+3) tula company kdun ky expected ahe ?
+
+
+########### donhi round probably 30-45 min chalale
